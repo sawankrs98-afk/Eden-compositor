@@ -1,0 +1,12 @@
+[package]
+name = "eden"
+version = "0.1.0"
+edition = "2024"
+default-run = "eden"
+
+[dependencies]
+smithay = { version = "0.7.0", default-features = false, features = ["wayland_frontend"] }
+softbuffer = "0.4"
+winit = "0.30"
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client", "server"] }

@@ -1,0 +1,14 @@
+[package]
+name = "compositor-labs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+smithay = { version = "0.7.0", default-features = false, features = ["wayland_frontend"] }
+softbuffer = "0.4"
+winit = "0.30"
+# Round 6 needs a Wayland *client* too, so we can test the server before any
+# real app can run against it. Smithay is server-side only, wayland-client is
+# the matching client library (the same one toolkits like GTK use under the
+# hood). It was already in Cargo.lock as a dependency of other crates.
+wayland-client = "0.31"

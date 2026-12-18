@@ -1,0 +1,9 @@
+[package]
+name = "compositor-labs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+softbuffer = "0.4"
+winit = "0.30"
+smithay = { version = "0.7.0", default-features = false, features = ["wayland_frontend"] }
